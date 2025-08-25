@@ -1,0 +1,5 @@
+SVM 97.96
+KNN 91.31
+Naive Bayes 98.90
+Logistic Regression 97.84
+Random Forest 98
